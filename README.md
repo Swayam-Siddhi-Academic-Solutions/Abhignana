@@ -5,7 +5,9 @@ India-wide news discovery. Sections, region filters, original links, local saved
 Each story identifies the source, publication date and a clickable original-source link (or an explicitly labeled Google News index link). Automated feeds are not independently fact-checked. RSS entries without a named publisher or usable link are excluded. The public site includes its editorial disclaimer and correction contact.
 
 ## Public site
-[Visit Abhignana](https://abhignana.abhilash1991.chatgpt.site).
+[GitHub Pages edition](https://swayam-siddhi-academic-solutions.github.io/Abhignana/) — static portal published from `docs/`.
+
+[Alternate hosted edition](https://abhignana.abhilash1991.chatgpt.site).
 
 ## Development
-Use Node.js 22.13+ and npm. Run `npm ci`, then `npm run dev`. Run `npm run build` to build the app. The deployment-specific site identity is intentionally omitted; configure your own hosting before publishing. This repository is a source snapshot; the live news edition is maintained separately.
+Use Node.js 22.13+ and npm. Run `npm ci`, then `npm run dev`. Run `npm run build` to build the app. The deployment-specific site identity is intentionally omitted; configure your own hosting before publishing. The static GitHub Pages edition is in `docs/`. Its `news.json` contains the dated daily edition and named source links. The news refresh automation updates that file. The server-backed source remains available separately in `app/`.
