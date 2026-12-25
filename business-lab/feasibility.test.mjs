@@ -1,0 +1,12 @@
+import assert from "node:assert/strict";
+import {assess,example} from "./feasibility.mjs";
+const x=assess(example);
+assert.equal(x.investment,800000);assert.equal(x.variable,63000);assert.equal(x.surplus,27000);assert.equal(x.breakEven,138461.54);assert.equal(x.paybackMonths,29.63);assert.equal(x.annualSurplus,324000);assert.deepEqual(x.scenarios.map(s=>s.surplus),[3600,27000,50400]);
+assert.equal(assess({...example,variablePercent:100}).breakEven,null);
+assert.equal(assess({...example,fixed:200000}).paybackMonths,null);
+assert.match(assess({...example,revenue:150000}).decision,/REWORK/);
+assert.throws(()=>assess({...example,revenue:0}));
+assert.throws(()=>assess({...example,variablePercent:-1}));
+assert.throws(()=>assess({...example,reserve:NaN}));
+assert.throws(()=>assess({...example,fixed:"90000"}));
+console.log("All feasibility engine tests passed.");
