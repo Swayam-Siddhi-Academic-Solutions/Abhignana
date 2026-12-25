@@ -1,6 +1,32 @@
 {
   "sections": [
     {
+      "id": "international",
+      "label": "International",
+      "short": "International",
+      "desc": "World affairs, global economy, science, technology, climate and international development",
+      "query": "world news OR global economy OR international development",
+      "color": "#295f8c",
+      "portals": [
+        [
+          "United Nations News",
+          "https://news.un.org/en/"
+        ],
+        [
+          "World Trade Organization",
+          "https://www.wto.org/"
+        ],
+        [
+          "World Bank",
+          "https://www.worldbank.org/"
+        ],
+        [
+          "World Health Organization",
+          "https://www.who.int/"
+        ]
+      ]
+    },
+    {
       "id": "policy",
       "label": "Government & Policy",
       "short": "Policy",

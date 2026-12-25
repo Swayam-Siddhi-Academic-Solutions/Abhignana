@@ -1,0 +1,65 @@
+{
+  "snapshotDate": "2026-12-25T02:19:46.878Z",
+  "items": [
+    {
+      "id": "intl-un-humanitarian-20261223",
+      "section": "international",
+      "title": "UN calls for peace and humanitarian access during the holidays",
+      "url": "https://www.un.org/sg/es/node/401528",
+      "source": "United Nations",
+      "published": "2026-12-23",
+      "official": true,
+      "summary": "The Secretary-General highlighted the needs of civilians affected by conflicts in Ukraine, Sudan and Yemen, urging an end to hostilities and action to protect people facing shortages of essential supplies."
+    },
+    {
+      "id": "intl-un-leadership-20261223",
+      "section": "international",
+      "title": "UN approves Catherine Pollard as interim Secretary-General",
+      "url": "https://apnews.com/article/0f15911af66bf8e17f5c923582916725",
+      "source": "Associated Press",
+      "published": "2026-12-23T19:17:40Z",
+      "official": false,
+      "summary": "The General Assembly approved the Guyanese diplomat to lead the organisation for two months beginning 1 January, while member states continue efforts to agree on a permanent successor."
+    },
+    {
+      "id": "intl-france-election-20261223",
+      "section": "international",
+      "title": "France brings forward its 2027 presidential election",
+      "url": "https://www.reuters.com/world/france-moves-presidential-election-rounds-forward-2026-12-23/",
+      "source": "Reuters",
+      "published": "2026-12-23T15:15:31Z",
+      "official": false,
+      "summary": "The French presidency announced that voting rounds are now scheduled for 11 and 25 April, moving them earlier to avoid overlap with the May Day holiday."
+    },
+    {
+      "id": "intl-us-china-trade-20261223",
+      "section": "international",
+      "title": "US and China extend tariff truce by six months",
+      "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+      "source": "Reuters",
+      "published": "2026-12-23",
+      "official": false,
+      "summary": "The agreement prolongs tariff limits and supports continued trade in critical minerals, even as disagreements over advanced semiconductor export controls persist."
+    },
+    {
+      "id": "intl-sk-hynix-investment-20261223",
+      "section": "international",
+      "title": "SK Hynix outlines $10 billion AI and semiconductor investment plan",
+      "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/",
+      "source": "Reuters",
+      "published": "2026-12-23T22:48:59Z",
+      "official": false,
+      "summary": "The South Korean memory-chip manufacturer plans investments during 2027 through an externally managed fund. The company has not disclosed the specific destinations of the planned capital."
+    },
+    {
+      "id": "intl-japan-ai-rates-20261224",
+      "section": "international",
+      "title": "Bank of Japan considers how global AI demand affects inflation",
+      "url": "https://www.reuters.com/markets/asia/boj-chief-highlights-ai-key-factor-affecting-rate-hike-pace-timing-2026-12-24/",
+      "source": "Reuters",
+      "published": "2026-12-24T04:06:37Z",
+      "official": false,
+      "summary": "Governor Kazuo Ueda said rising demand for AI technology is supporting Japanese exports and may affect the pace of monetary policy decisions through its impact on prices and investment."
+    }
+  ]
+}
