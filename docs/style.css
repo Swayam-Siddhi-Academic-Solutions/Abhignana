@@ -27,3 +27,12 @@
 
 /* Footer identity */
 .footer-brand{display:flex;align-items:center;gap:16px;flex-wrap:wrap;align-self:start}.footer-logo{display:block;width:96px;height:96px;flex:none;object-fit:contain;background:#fff;border-radius:12px;padding:5px}.footer-brand p{margin:5px 0 0}@media(max-width:720px){.footer-logo{width:80px;height:80px}.footer-brand{gap:13px}}
+
+/* Edition switcher in the top masthead */
+.topline .width{height:auto;min-height:33px;gap:8px;padding-block:4px;flex-wrap:wrap}
+.edition-switch{display:flex;align-items:center;gap:10px;flex-shrink:0;white-space:nowrap}
+.edition-switch a{color:#c6d5e1;text-decoration:none;text-transform:uppercase;letter-spacing:.07em;padding:3px 0;line-height:1.4;border-bottom:2px solid transparent}
+.edition-switch a:hover,.edition-switch a:focus-visible{color:#fff;border-color:#c6d5e1}
+.edition-switch a[aria-current="page"]{color:#fff;border-color:#d8bd7b;font-weight:800}
+.edition-divider{height:12px;width:1px;background:#9bb3c6;opacity:.7}
+@media(max-width:560px){.edition-switch{gap:6px}.edition-switch a{letter-spacing:.025em}.topline .width{gap:4px 8px}}
