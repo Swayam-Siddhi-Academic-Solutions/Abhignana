@@ -1,6 +1,20 @@
 {
-  "snapshotDate": "2026-12-26T03:16:33Z",
+  "snapshotDate": "2026-12-27T03:28:40Z",
   "items": [
+    {
+      "id": "angul-medical-recruitment-20261224",
+      "section": "careers",
+      "title": "Angul district advertises medical officer recruitment and specialist empanelment",
+      "url": "https://anugola.odisha.gov.in/en/advertisement/walk-interview-recruitment-medical-officer-full-time-and-empanelment-part-time",
+      "source": "Angul District Administration",
+      "published": "2026-12-24",
+      "official": true,
+      "summary": "The district lists a walk-in recruitment and empanelment notice with a January 5, 2027 end date. Applicants should check the attached advertisement for the actual interview schedule and credentials.",
+      "region": "Odisha",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
     {
       "id": "intl-un-leadership-20261223",
       "section": "international",
@@ -11,6 +25,19 @@
       "official": false,
       "summary": "The General Assembly approved the Guyanese diplomat to lead the organisation for two months beginning 1 January, while member states continue efforts to agree on a permanent successor.",
       "archivedAt": "2026-12-25T03:15:30.444Z",
+      "sourceStatus": "unverified",
+      "checkedAt": "2026-12-27T03:23:36.000Z"
+    },
+    {
+      "id": "intl-asia-markets-20261225",
+      "section": "international",
+      "title": "Japanese and Chinese shares slip in quiet year-end holiday trading",
+      "url": "https://apnews.com/article/479c58d8cc02b7e8fdba1d3caa8e09d1",
+      "source": "Associated Press",
+      "published": "2026-12-25",
+      "official": false,
+      "summary": "Tokyo and Shanghai shares declined as many other markets were closed for Christmas. Investors weighed the US–China trade outlook and possible new restrictions on advanced chips.",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -25,7 +52,7 @@
       "summary": "Authorities reported thousands of affected households. Heavy rain and inadequate urban drainage have intensified flood risks in Congo's capital.",
       "archivedAt": "2026-12-25T03:20:40.781Z",
       "sourceStatus": "unverified",
-      "checkedAt": null
+      "checkedAt": "2026-12-27T03:23:36.000Z"
     },
     {
       "id": "asrb-qualification-addendum-20261223",
@@ -39,7 +66,7 @@
       "region": "All India",
       "archivedAt": "2026-12-25T03:20:40.781Z",
       "sourceStatus": "unverified",
-      "checkedAt": null
+      "checkedAt": "2026-12-27T03:23:36.000Z"
     },
     {
       "id": "belagavi-court-20261222",
@@ -52,6 +79,20 @@
       "summary": "The ongoing recruitment notice covers stenographer, typist, typist-copyist, process server and peon roles. Consult the official application page for role-specific dates and requirements.",
       "region": "Karnataka",
       "archivedAt": "2026-12-26T03:14:42.092Z",
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-27T03:23:36.000Z"
+    },
+    {
+      "id": "dharashiv-lab-recruitment-20261224",
+      "section": "careers",
+      "title": "Dharashiv invites applications for contractual health programme positions",
+      "url": "https://cdn.s3waas.gov.in/s3642e92efb79421734881b53e1e1b18b6/uploads/2026/12/17979376207291.pdf#page=1",
+      "source": "Civil Surgeon, Dharashiv",
+      "published": "2026-12-24",
+      "official": true,
+      "summary": "The official notice covers contractual positions including a laboratory technician under the Maharashtra State AIDS Control Society. Applications close January 7, 2027.",
+      "region": "Maharashtra",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -66,8 +107,8 @@
       "summary": "RISL tender reference F4.15(34)/RISL/Tech/2026/5168 lists a January 22, 2027, 15:00 submission deadline. Check the tender listing and corrigenda before bidding.",
       "region": "Rajasthan",
       "archivedAt": "2026-12-24T02:51:09.794Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-27T03:23:36.000Z"
     },
     {
       "id": "india-rice-export-20261225",
@@ -80,8 +121,8 @@
       "summary": "Export-market reporting indicates stable Indian rice prices amid slower holiday-season trading. FPOs and traders can use the market update as context rather than a guaranteed sale price.",
       "region": "All India",
       "archivedAt": "2026-12-26T03:14:42.092Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-27T03:23:36.000Z"
     },
     {
       "id": "tender-2026-ireld-859928-1",
@@ -95,7 +136,7 @@
       "region": "Kerala",
       "archivedAt": "2026-12-26T03:14:42.092Z",
       "sourceStatus": "unverified",
-      "checkedAt": null
+      "checkedAt": "2026-12-27T03:23:36.000Z"
     },
     {
       "id": "tender-2026-csl-860066-1",
@@ -108,6 +149,19 @@
       "summary": "Tender 2026_CSL_860066_1 concerns electrical testing in Malpe and Hangarakatte. The listing specifies December 30, 2026 at 3:30 PM as the closing time.",
       "region": "Karnataka",
       "archivedAt": "2026-12-26T03:14:42.092Z",
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-27T03:23:36.000Z"
+    },
+    {
+      "id": "tender-2026-mst-860225-1",
+      "section": "tenders",
+      "title": "Biotechnology department lists EOI for appointment of an architect",
+      "url": "https://eprocure.gov.in/epublish/app?component=%24DirectLink&page=FrontEndTendersByOrganisation&service=direct&sp=SnGKBGZPC0YWw0b2oBPGIdg%3D%3D",
+      "source": "Central Public Procurement Portal · Department of Biotechnology",
+      "published": "2026-12-26",
+      "official": true,
+      "summary": "Tender 2026_MST_860225_1 was published on December 26 and closes January 15, 2027 at 3 PM. Consult the official organisation listing for the scope and bid conditions.",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -123,7 +177,7 @@
       "region": "All India",
       "archivedAt": "2026-12-26T03:14:42.092Z",
       "sourceStatus": "unverified",
-      "checkedAt": null
+      "checkedAt": "2026-12-27T03:23:36.000Z"
     },
     {
       "id": "tender-2026-nbcc-860191-1",
@@ -136,6 +190,34 @@
       "summary": "Tender 2026_NBCC_860191_1 covers a school building, quarters and related facilities. The listed deadline is January 14, 2027 at 3 PM; check the original specification.",
       "region": "Tamil Nadu",
       "archivedAt": "2026-12-26T03:14:42.092Z",
+      "sourceStatus": "unverified",
+      "checkedAt": "2026-12-27T03:23:36.000Z"
+    },
+    {
+      "id": "gjust-financial-aid-20261226",
+      "section": "funding",
+      "title": "Guru Jambheshwar University posts student financial assistance notice",
+      "url": "https://gjust.ac.in/Page/Index_notification/News-and-Announcements/670",
+      "source": "Guru Jambheshwar University of Science & Technology",
+      "published": "2026-12-26",
+      "official": true,
+      "summary": "The university lists an invitation for financial assistance applications for needy students for the 2026–27 academic year. Students should consult the notice for the eligibility and submission schedule.",
+      "region": "Haryana",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "tender-iim-sirmaur-20261224",
+      "section": "tenders",
+      "title": "IIM Sirmaur lists open quotation requests for campus facilities",
+      "url": "https://iimsirmaur.ac.in/all_tenders",
+      "source": "Indian Institute of Management Sirmaur",
+      "published": "2026-12-24",
+      "official": true,
+      "summary": "The institute lists a library CCTV equipment quotation request closing December 31, 2026 and a separate campus LPG storage installation request closing January 6, 2027. Check the official documents for conditions.",
+      "region": "Himachal Pradesh",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -151,8 +233,8 @@
       "region": "All India",
       "publisherUrl": "https://azimpremjifoundation.org/social-startups-programme/",
       "archivedAt": "2026-12-26T03:14:42.092Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-27T03:23:36.000Z"
     },
     {
       "id": "bom-drought-csr-20261225",
@@ -165,8 +247,8 @@
       "summary": "The contribution to Maharashtra’s Chief Minister’s Relief Fund is intended to support water conservation and drought resilience. It is not an open grant call.",
       "region": "Maharashtra",
       "archivedAt": "2026-12-26T03:14:42.092Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-27T03:23:36.000Z"
     },
     {
       "id": "cbm-sbi-tripura-20261226",
@@ -179,8 +261,8 @@
       "summary": "More than 200 teachers and special educators completed training focused on inclusive classrooms and foundational learning. The initiative aims to reach 600 teachers and 18 special educators.",
       "region": "Tripura",
       "archivedAt": "2026-12-26T03:14:42.092Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-27T03:23:36.000Z"
     },
     {
       "id": "motilal-oswal-nayanta-20261224",
@@ -193,6 +275,33 @@
       "summary": "The foundation and Nayanta University announced a partnership for residential facilities intended to accommodate approximately 400 students. This is a funding commitment, not an open grant invitation.",
       "region": "Maharashtra",
       "archivedAt": "2026-12-26T03:14:42.092Z",
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-27T03:23:36.000Z"
+    },
+    {
+      "id": "ntpc-archery-csr-20261227",
+      "section": "funding",
+      "title": "NTPC-supported archery championships highlight travel and accommodation needs",
+      "url": "https://indiacsr.in/ntpc-csr-archery-nationals-amaravati/",
+      "source": "India CSR",
+      "published": "2026-12-27",
+      "official": false,
+      "summary": "The Amaravati competition offers boarding and lodging to eligible under-15 entrants, while younger age groups arrange their own accommodation and receive lunch. This is a CSR programme report, not a grant invitation.",
+      "region": "Andhra Pradesh",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "sail-akshaya-patra-20261226",
+      "section": "funding",
+      "title": "SAIL and Akshaya Patra partnership reports reaching 65,000 children with daily meals",
+      "url": "https://indiacsr.in/sail-and-akshaya-patra-reach-65000-children-daily-with-meals-in-bhilai-and-rourkela/",
+      "source": "India CSR",
+      "published": "2026-12-26",
+      "official": false,
+      "summary": "The report revisits figures presented at a December 2 steel ministry workshop: approximately 25,000 children in Bhilai and 40,000 in Rourkela receive meals. It is a CSR delivery update, not a funding call.",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -207,6 +316,34 @@
       "summary": "The partnership has enabled 41 young people to pursue hospitality training and practical work experience. This is a programme update, not a new application call.",
       "region": "Manipur",
       "archivedAt": "2026-12-26T03:14:42.092Z",
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-27T03:23:36.000Z"
+    },
+    {
+      "id": "west-bengal-ssk-upgrades-20261226",
+      "section": "education",
+      "title": "West Bengal announces plan to upgrade 12,000 early learning centres to primary schools",
+      "url": "https://indianexpress.com/article/education/west-bengal-12000-ssk-primary-schools-upgrade-kanyaratna-hike-nep-suvendu-adhikari-11022028/",
+      "source": "The Indian Express",
+      "published": "2026-12-26",
+      "official": false,
+      "summary": "The chief minister announced planned upgrades of Shishu Shiksha Kendras and changes to scholarship eligibility for classes 5–8. The formal notification is expected; the changes are not yet confirmed as implemented.",
+      "region": "West Bengal",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "crop-residue-audit-20261226",
+      "section": "agriculture",
+      "title": "Agriculture ministry assessment flags gaps in crop residue machinery maintenance",
+      "url": "https://indianexpress.com/article/india/a-third-of-stubble-management-machines-defunct-centres-audit-11021252/",
+      "source": "The Indian Express",
+      "published": "2026-12-26",
+      "official": false,
+      "summary": "Reporting on an internal assessment indicates that roughly one-third of distributed crop residue management machines were not functioning, underscoring the need for equipment upkeep and access to working machinery.",
+      "region": "All India",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -221,6 +358,20 @@
       "summary": "An official addendum extends online applications to January 7, 2027 at 5 PM. Candidates should refer to advertisement MR/HR/APP2/2026-27 and subsequent official notices.",
       "region": "Uttar Pradesh",
       "archivedAt": "2026-12-25T03:20:40.781Z",
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-27T03:23:36.000Z"
+    },
+    {
+      "id": "tender-kalyani-furniture-20261224",
+      "section": "tenders",
+      "title": "University of Kalyani invites furniture supply bids",
+      "url": "https://klyuniv.ac.in/app/uploads/2026/12/Tender-Notification.pdf",
+      "source": "University of Kalyani",
+      "published": "2026-12-24",
+      "official": true,
+      "summary": "Tender KU/DO/FUR./2026-27/17 seeks eligible furniture suppliers. The notice specifies January 4, 2027 at 4 PM for receipt of sealed bids.",
+      "region": "West Bengal",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -239,6 +390,20 @@
       "checkedAt": "2026-12-25T03:20:53.794Z"
     },
     {
+      "id": "aepc-apparel-us-20261226",
+      "section": "msme",
+      "title": "Apparel exporters seek zero-duty US market access for products using American cotton",
+      "url": "https://m.economictimes.com/small-biz/trade/exports/insights/aepc-urges-duty-free-us-access-for-indian-apparel-made-with-us-origin-cotton/articleshow/137054616.cms",
+      "source": "The Economic Times",
+      "published": "2026-12-26",
+      "official": false,
+      "summary": "The Apparel Export Promotion Council requested a comprehensive duty exemption as part of a proposed textile mechanism. The request is a policy proposal, not an approved tariff concession.",
+      "region": "All India",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "nlcil-jet-electrical-20261224",
       "section": "careers",
       "title": "NLC India announces 74 electrical junior engineer trainee vacancies",
@@ -249,6 +414,20 @@
       "summary": "Diploma holders in electrical or electrical and electronics engineering can review the recruitment notice. Online registration closes January 29, 2027; consult the official advertisement for the opening date and criteria.",
       "region": "Tamil Nadu",
       "archivedAt": "2026-12-25T03:20:40.781Z",
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-27T03:23:36.000Z"
+    },
+    {
+      "id": "maids-design-project-20261224",
+      "section": "careers",
+      "title": "Delhi dental institute invites applications for senior project associate roles",
+      "url": "https://maids.delhi.gov.in/sites/default/files/maids/circulars-orders/advertisement_senior_project_associate%2C_dst.pdf#page=1",
+      "source": "Maulana Azad Institute of Dental Sciences",
+      "published": "2026-12-24",
+      "official": true,
+      "summary": "The contractual positions support a DST-backed dental technology prototype project. Applications close January 7, 2027 at noon; consult the notice for role-specific qualifications and documents.",
+      "region": "Delhi",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -263,6 +442,20 @@
       "summary": "The report describes a learning initiative for around 200 students from rural government schools, featuring AI, robotics, 3D printing and virtual reality activities.",
       "region": "Telangana",
       "archivedAt": "2026-12-26T03:14:42.092Z",
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-27T03:23:36.000Z"
+    },
+    {
+      "id": "nandurbar-growth-hub-20261226",
+      "section": "msme",
+      "title": "Nandurbar launches district innovation and incubation centre",
+      "url": "https://newsonair.gov.in/fadnavis-says-maharashtra-committed-to-nandurbars-development/",
+      "source": "Akashvani News",
+      "published": "2026-12-26",
+      "official": false,
+      "summary": "Maharashtra's chief minister highlighted a district incubation centre and plans for industrial infrastructure in Nandurbar, Navapur and Shahada to encourage local enterprises and employment.",
+      "region": "Maharashtra",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -291,8 +484,8 @@
       "summary": "The state government requested intervention through the State Level Bankers’ Committee to address loan recovery in drought-affected areas. The request does not constitute a blanket loan waiver.",
       "region": "Karnataka",
       "archivedAt": "2026-12-26T03:14:42.092Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-27T03:23:36.000Z"
     },
     {
       "id": "karnataka-negilayogi-20261223",
@@ -305,8 +498,8 @@
       "summary": "The proposed Negilayogi pilot is expected to begin in Doddaballapur and Hosakote in the next financial year. Eligibility and rollout details should be confirmed with the state.",
       "region": "Karnataka",
       "archivedAt": "2026-12-26T03:14:42.092Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-27T03:23:36.000Z"
     },
     {
       "id": "arunachal-farm-market-20261223",
@@ -337,6 +530,20 @@
       "checkedAt": null
     },
     {
+      "id": "india-startup-funding-20261226",
+      "section": "msme",
+      "title": "Tech startup funding remains near $11.9 billion in 2026 as deal count falls",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/indias-startup-funding-flat-at-11-9bn-in-2026/articleshow/137051627.cms",
+      "source": "The Times of India",
+      "published": "2026-12-26",
+      "official": false,
+      "summary": "Tracxn's annual report estimates that Indian technology startups raised slightly more than in 2025, while reported funding rounds fell from 2,609 to 1,623. Capital appears concentrated among fewer deals.",
+      "region": "All India",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "gujarat-ai-students-20261222",
       "section": "education",
       "title": "Gujarat plans AI foundational learning for five lakh college students",
@@ -347,6 +554,20 @@
       "summary": "The state approved an AI skills mission aimed at foundation, applied and advanced learning, with curricular integration planned from academic year 2027–28.",
       "region": "Gujarat",
       "archivedAt": "2026-12-25T03:20:40.781Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "gujarat-high-value-horticulture-20261226",
+      "section": "agriculture",
+      "title": "Gujarat prepares incentives for high-value horticulture and microgreens",
+      "url": "https://timesofindia.indiatimes.com/city/ahmedabad/gujarat-plans-push-for-cultivation-of-microgreens-exotic-fruits/articleshow/137067631.cms",
+      "source": "The Times of India",
+      "published": "2026-12-26",
+      "official": false,
+      "summary": "The state is preparing a proposed scheme encouraging horticulture farmers, women entrepreneurs and self-help groups to cultivate higher-value crops. Financial support and cluster plans are not yet final.",
+      "region": "Gujarat",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -435,6 +656,34 @@
       "checkedAt": null
     },
     {
+      "id": "haryana-rural-startup-centres-20261226",
+      "section": "msme",
+      "title": "Haryana proposes three rural startup centres for market access",
+      "url": "https://timesofindia.indiatimes.com/city/gurgaon/haryana-plans-three-rural-startup-centres-to-help-entrepreneurs-secure-first-orders/articleshow/137053864.cms",
+      "source": "The Times of India",
+      "published": "2026-12-26",
+      "official": false,
+      "summary": "The planned centres for 2027–28 would help rural innovators test products, identify buyers and obtain initial commercial orders. The chief minister announced the proposal as part of wider entrepreneurship support.",
+      "region": "Haryana",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "iitkgp-tripura-ai-health-20261227",
+      "section": "technology",
+      "title": "IIT Kharagpur showcases healthcare technology collaborations in Tripura",
+      "url": "https://timesofindia.indiatimes.com/city/guwahati/iit-kharagpur-pushes-ai-based-healthcare-solutions-for-remote-areas-in-tripura/articleshow/137068290.cms",
+      "source": "The Times of India",
+      "published": "2026-12-27",
+      "official": false,
+      "summary": "The Swasthya4All event in Agartala explored AI-assisted healthcare, connected medical technologies and research partnerships focused on underserved communities. It was a technology and research forum.",
+      "region": "Tripura",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "dharwad-agri-expo-20261222",
       "section": "agriculture",
       "title": "Dharwad agri-startup expo highlights practical farm innovations",
@@ -447,6 +696,20 @@
       "archivedAt": "2026-12-24T02:51:09.794Z",
       "sourceStatus": "available",
       "checkedAt": "2026-12-25T03:20:53.794Z"
+    },
+    {
+      "id": "davanagere-farm-ponds-20261227",
+      "section": "agriculture",
+      "title": "Farm pond applications surge in drought-hit Davanagere",
+      "url": "https://timesofindia.indiatimes.com/city/hubballi/drought-sparks-threefold-surge-in-farm-pond-demand-in-davanagere/articleshow/137068288.cms",
+      "source": "The Times of India",
+      "published": "2026-12-27",
+      "official": false,
+      "summary": "The agriculture department has received applications for 901 additional farm ponds under Krishi Bhagya, while additional subsidy funding is awaited. Local officials have submitted a funding proposal.",
+      "region": "Karnataka",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
     },
     {
       "id": "davanagere-lake-20261224",
@@ -533,6 +796,20 @@
       "checkedAt": "2026-12-25T03:20:53.794Z"
     },
     {
+      "id": "iitb-research-translation-20261226",
+      "section": "technology",
+      "title": "IIT Bombay plans to recognise faculty contributions to technology commercialisation",
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/iit-to-reward-faculty-for-research-led-start-ups/articleshow/137054598.cms",
+      "source": "The Times of India",
+      "published": "2026-12-26",
+      "official": false,
+      "summary": "The institute is revising faculty assessment to recognise translational research and startup development. Its TRYST initiative aims to move selected laboratory technologies closer to market readiness.",
+      "region": "Maharashtra",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "noida-business-parks-20261223",
       "section": "technology",
       "title": "Noida proposes three business parks for AI, IT and robotics industries",
@@ -545,6 +822,20 @@
       "archivedAt": "2026-12-24T02:51:09.794Z",
       "sourceStatus": "available",
       "checkedAt": "2026-12-25T03:20:53.794Z"
+    },
+    {
+      "id": "bihar-investment-implementation-20261226",
+      "section": "msme",
+      "title": "Bihar reports investment proposals moving into implementation",
+      "url": "https://timesofindia.indiatimes.com/city/patna/rs-5-lakh-crore-investment-proposals-enter-implementation-phase-in-bihar-says-samrat/articleshow/137045335.cms",
+      "source": "The Times of India",
+      "published": "2026-12-26",
+      "official": false,
+      "summary": "The chief minister said MoU-linked proposals worth ₹5 lakh crore were advancing towards implementation and highlighted industrial corridors and local procurement as potential employment drivers.",
+      "region": "Bihar",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
     },
     {
       "id": "fuel-bmc-civic-csr-20261223",
@@ -599,6 +890,20 @@
       "summary": "A reported ₹40.84 crore initiative covers 987 institutions, including staff and student capacity-building measures to improve residential school safety.",
       "region": "Maharashtra",
       "archivedAt": "2026-12-25T03:20:40.781Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "jharkhand-organic-policy-20261226",
+      "section": "agriculture",
+      "title": "Jharkhand draft organic farming policy targets 500 clusters by 2031",
+      "url": "https://timesofindia.indiatimes.com/city/ranchi/draft-policy-eyes-linking-2-lakh-jharkhand-farmers-to-organic-farming-by-2031/articleshow/137065243.cms",
+      "source": "The Times of India",
+      "published": "2026-12-26",
+      "official": false,
+      "summary": "The draft envisages connecting two lakh farmers to organic cultivation, improving certification and strengthening FPOs, cooperatives and input supply chains. The framework is still a proposal.",
+      "region": "Jharkhand",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -728,6 +1033,20 @@
       "checkedAt": null
     },
     {
+      "id": "tender-tripura-repairs-20261224",
+      "section": "tenders",
+      "title": "Tripura University lists campus repair and maintenance tender",
+      "url": "https://tripurauniv.ac.in/site/index.php/en/tenders-e-tenders-en",
+      "source": "Tripura University",
+      "published": "2026-12-24",
+      "official": true,
+      "summary": "The university's engineering cell lists tender TU/Engg. Cell/Civil/mtc./19/2026-27 for repair and maintenance of staff accommodation, with submission closing January 7, 2027.",
+      "region": "Tripura",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "rajasthan-development-20261225",
       "section": "policy",
       "title": "Rajasthan announces development projects worth nearly ₹7,000 crore",
@@ -778,6 +1097,47 @@
       "official": true,
       "summary": "WHO reports the country has reached the 42-day milestone without a new case, reflecting the public-health response and surveillance efforts.",
       "archivedAt": "2026-12-26T03:14:42.092Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "intl-cleanenergy-review-20261226",
+      "section": "international",
+      "title": "Year-end review tracks growth in clean technologies amid climate setbacks",
+      "url": "https://www.business-standard.com/world-news/the-good-climate-news-of-2026-emissions-dip-clean-energy-gains-momentum-126122600062_1.html",
+      "source": "Business Standard · Bloomberg",
+      "published": "2026-12-26",
+      "official": false,
+      "summary": "A Bloomberg review says fossil-fuel emissions are projected to decline in 2026 while adoption of electric vehicles and other cleaner technologies continues. The emissions figure is an estimate, not a final annual total.",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "tender-2026-iti-860246-1",
+      "section": "tenders",
+      "title": "ITI Bengaluru lists tender for electronic components",
+      "url": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink&page=FrontEndAdvancedSearchResult&service=direct",
+      "source": "Central Public Procurement Portal · ITI Limited",
+      "published": "2026-12-26",
+      "official": true,
+      "summary": "Tender 2026_ITI_860246_1 covers supply of RF choke components to the Bengaluru plant. The official listing specifies January 4, 2027 at 4 PM as the deadline; search by tender ID for details.",
+      "region": "Karnataka",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "tender-unionbank-mehsana-20261225",
+      "section": "tenders",
+      "title": "Union Bank lists project architect and consultant tender in Mehsana",
+      "url": "https://www.eprocure.gov.in/epublish/app?component=%24DirectLink&page=FrontEndTendersByOrganisation&service=direct&sp=SgatqqCEHSTgC5SRdlxjoxqhl77dSWMTKfeJVodpjiuY%3D",
+      "source": "Central Public Procurement Portal · Union Bank of India",
+      "published": "2026-12-25",
+      "official": true,
+      "summary": "Tender 2026_UBoI_860205_1 concerns interior furnishing consultancy for bank facilities in Mehsana. The listing specifies a January 15, 2027, 3 PM closing time.",
+      "region": "Gujarat",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -834,6 +1194,34 @@
       "summary": "The reported findings highlight the financing gap and the need to improve credit access, particularly as smaller businesses expand their use of digital tools.",
       "region": "All India",
       "archivedAt": "2026-12-26T03:14:42.092Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "tur-market-arrivals-20261225",
+      "section": "agriculture",
+      "title": "Tur arrivals in Maharashtra markets increase despite lower expected national production",
+      "url": "https://www.financialexpress.com/policy/economy-kharif-arrivals-ease-price-pressure-on-tur-dal-4419570/",
+      "source": "Financial Express",
+      "published": "2026-12-25",
+      "official": false,
+      "summary": "Market arrivals from November 1 to December 23 were reported higher in Maharashtra than a year earlier. Government stocks and imports may supplement supplies as deficient rainfall affects estimated output.",
+      "region": "Maharashtra",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "eil-project-hiring-20261224",
+      "section": "careers",
+      "title": "Engineers India Limited advertises 14 fixed-term engineering and technician roles",
+      "url": "https://www.freejobalert.com/articles/eil-recruitment-2026-associate-technician-associate-engineer-3093922",
+      "source": "FreeJobAlert",
+      "published": "2026-12-24",
+      "official": false,
+      "summary": "Recruitment reporting lists civil, planning and project technician roles with an online registration deadline of January 7, 2027 at 2 PM. Check advertisement HRD/Rectt./Advt./2026-27/13 on EIL's official website.",
+      "region": "All India",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -948,6 +1336,20 @@
       "checkedAt": null
     },
     {
+      "id": "karnataka-rural-water-20261226",
+      "section": "policy",
+      "title": "Karnataka prioritises rural drinking water and property documentation during drought",
+      "url": "https://www.newindianexpress.com/states/karnataka/2026/Dec/26/khandre-bars-officials-bengaluru-visits-amid-el-ni%C3%B1o-concerns",
+      "source": "The New Indian Express",
+      "published": "2026-12-26",
+      "official": false,
+      "summary": "The rural development minister directed departmental officials to remain focused on local drought response and drinking water provision. The department is also working towards its e-Swathu documentation target.",
+      "region": "Karnataka",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "gujarat-msme-conclave-20261223",
       "section": "msme",
       "title": "Gujarat MSME conclave to focus on manufacturing and exports in January",
@@ -972,6 +1374,48 @@
       "summary": "A government briefing marks 26 years of the rural road programme, reporting 8,58,551 km of sanctioned roads and 13,081 bridges as of December 24. This is a scheme update, not a bid notice.",
       "region": "All India",
       "archivedAt": "2026-12-25T03:20:40.781Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2355438",
+      "section": "technology",
+      "title": "National Test House opens Chennai pressure testing facility for valves and taps",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355438&lang=2&reg=48",
+      "source": "Ministry of Consumer Affairs, Food & Public Distribution · PIB",
+      "published": "2026-12-26",
+      "official": true,
+      "summary": "The facility inaugurated on December 24 will conduct static and dynamic tests on sanitary tapware under IS 8931:2021, supporting quality assurance and product testing.",
+      "region": "Tamil Nadu",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2355479",
+      "section": "agriculture",
+      "title": "Fisheries ministry highlights livelihood and export growth in India's fisheries sector",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355479&lang=2&reg=48",
+      "source": "Ministry of Fisheries, Animal Husbandry & Dairying · PIB",
+      "published": "2026-12-26",
+      "official": true,
+      "summary": "The ministry said fisheries support approximately three crore fishers and fish farmers and reported seafood exports of ₹73,890 crore in FY2025–26. The update recognises producer organisations and cooperatives.",
+      "region": "All India",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2355485",
+      "section": "education",
+      "title": "Vice-President urges colleges to equip students for AI and technological opportunities",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355485&lang=2&reg=48",
+      "source": "Vice President's Secretariat · PIB",
+      "published": "2026-12-26",
+      "official": true,
+      "summary": "At Nehru Memorial College's golden jubilee in Sullia, the Vice-President encouraged institutions to strengthen research, critical thinking and innovation while developing students' broader capabilities.",
+      "region": "Karnataka",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -1286,6 +1730,20 @@
       "checkedAt": null
     },
     {
+      "id": "pib-2354539",
+      "section": "technology",
+      "title": "BHASHINI demonstrates multilingual AI at natural language processing conference",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354539&lang=2&reg=48",
+      "source": "Ministry of Electronics & IT · PIB",
+      "published": "2026-12-24",
+      "official": true,
+      "summary": "The Digital India language technology initiative provided live translation and multilingual streaming at ICON 2026 in Guwahati, demonstrating language accessibility in academic settings.",
+      "region": "Assam",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "pib-2354555",
       "section": "policy",
       "title": "Jal Jeevan Mission reports full Har Ghar Jal coverage in 11 states and UTs",
@@ -1422,6 +1880,104 @@
       "summary": "The government announced awards scheduled for December 26 recognising children from 16 states and union territories across multiple achievement fields.",
       "region": "All India",
       "archivedAt": "2026-12-26T03:14:42.092Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2355425",
+      "section": "msme",
+      "title": "Capital goods sector briefing outlines role of industrial machinery in manufacturing",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355425&lang=1&reg=3",
+      "source": "Press Information Bureau",
+      "published": "2026-12-26",
+      "official": true,
+      "summary": "A government backgrounder describes the role of machinery, equipment and testing instruments in industrial modernisation. It estimates capital goods contribute about 1.9% of GDP.",
+      "region": "All India",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2355482",
+      "section": "education",
+      "title": "President calls for equal learning and development opportunities for children",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355482&lang=9&reg=1",
+      "source": "President's Secretariat · PIB",
+      "published": "2026-12-26",
+      "official": true,
+      "summary": "During the national child awards ceremony, the President encouraged schools and parents to support physical activity and equal access to quality education. This updates the awards preview published earlier.",
+      "region": "All India",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2355497",
+      "section": "funding",
+      "title": "NSFDC educational loan update highlights assistance for eligible SC students",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355497&lang=2&reg=48",
+      "source": "Ministry of Social Justice & Empowerment · PIB",
+      "published": "2026-12-26",
+      "official": true,
+      "summary": "The ministry reports concessional financing up to ₹40 lakh per student under the existing Educational Loan Scheme for professional and technical studies in India or abroad. Eligibility and terms should be checked with channelising agencies.",
+      "region": "All India",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2355498",
+      "section": "policy",
+      "title": "Centre highlights revised honorarium for special police officers in Jammu and Kashmir",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355498&lang=2&reg=48",
+      "source": "Ministry of Science & Technology · PIB",
+      "published": "2026-12-26",
+      "official": true,
+      "summary": "A ministerial release acknowledged the recently enhanced honorarium for special police officers in Jammu and Kashmir, recognising their service. It does not announce new recruitment.",
+      "region": "Jammu and Kashmir",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2355513",
+      "section": "education",
+      "title": "Rashtriya Raksha University hosts inter-university Wushu championship",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355513&lang=2&reg=48",
+      "source": "Ministry of Home Affairs · PIB",
+      "published": "2026-12-26",
+      "official": true,
+      "summary": "The December 25–30 championship brings together 1,601 athletes from 139 universities and 24 states and UTs. The university invited closer collaboration in training and indigenous sports.",
+      "region": "Gujarat",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2355527",
+      "section": "policy",
+      "title": "Panchayati Raj ministry reports ₹1,769 crore in rural credit linked to SVAMITVA",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355527&lang=1&reg=6",
+      "source": "Ministry of Panchayati Raj · PIB",
+      "published": "2026-12-26",
+      "official": true,
+      "summary": "The ministry highlighted institutional borrowing enabled by rural property records and the importance of village-led development planning. This is a progress update, not a new credit application announcement.",
+      "region": "All India",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2355537",
+      "section": "policy",
+      "title": "MY Bharat convenes Uttarakhand youth volunteers to strengthen grassroots outreach",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355537&lang=2&reg=48",
+      "source": "Ministry of Youth Affairs and Sports · PIB",
+      "published": "2026-12-26",
+      "official": true,
+      "summary": "The convention in Dehradun brought youth volunteers and district officers together to improve grassroots coordination, mobilisation and digital outreach.",
+      "region": "Uttarakhand",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -1944,6 +2500,19 @@
       "checkedAt": null
     },
     {
+      "id": "intl-brazil-davos-20261226",
+      "section": "international",
+      "title": "Brazil's president plans return to Davos to advocate multilateral cooperation",
+      "url": "https://www.reuters.com/business/davos/brazils-lula-return-davos-after-20-years-push-multilateralism-2026-12-26/",
+      "source": "Reuters",
+      "published": "2026-12-26",
+      "official": false,
+      "summary": "President Lula announced plans to attend the World Economic Forum meeting after nearly two decades away. His announcement comes as Brazil faces weaker growth and a reduced 2027 central bank forecast.",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "intl-paraguay-floods-20261223",
       "section": "international",
       "title": "Paraguay declares national climate emergency after widespread flooding",
@@ -1953,6 +2522,19 @@
       "official": false,
       "summary": "The government announced emergency measures to support evacuation and rescue operations after severe rainfall and storms displaced communities.",
       "archivedAt": "2026-12-25T03:20:40.781Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "intl-us-chip-bill-20261225",
+      "section": "international",
+      "title": "US president signals intent to sign legislation tightening AI chip export restrictions",
+      "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/",
+      "source": "Reuters",
+      "published": "2026-12-25",
+      "official": false,
+      "summary": "Congress approved legislation restricting China's access to advanced US computing chips. President Trump said he intended to sign it; the report describes the measure as pending presidential action.",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -2018,6 +2600,19 @@
       "official": false,
       "summary": "Libyan authorities announced that the airport's first terminal was ready to receive passengers and outlined plans for a second terminal, marking a step toward restored air connectivity.",
       "archivedAt": "2026-12-25T03:20:40.781Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "intl-maldives-tourism-20261226",
+      "section": "international",
+      "title": "Maldives clarifies that resorts can continue Christmas and New Year celebrations",
+      "url": "https://www.reuters.com/world/asia-pacific/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism-2026-12-26/",
+      "source": "Reuters",
+      "published": "2026-12-26",
+      "official": false,
+      "summary": "Tourism authorities said resort festive programmes can proceed normally, following a disputed religious affairs notice that the issuing ministry said was under internal review.",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -2142,6 +2737,19 @@
       "checkedAt": null
     },
     {
+      "id": "intl-el-nino-20261226",
+      "section": "international",
+      "title": "Strong El Niño could have wide-ranging climate and economic impacts in 2027",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+      "source": "The Guardian",
+      "published": "2026-12-26",
+      "official": false,
+      "summary": "Researchers expect the unusually strong El Niño to influence rainfall, temperatures and crop conditions as it peaks around December and January. Regional effects remain uncertain.",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "intl-denmark-green-growth-20261224",
       "section": "international",
       "title": "Denmark links ambitious climate goals with economic resilience",
@@ -2151,6 +2759,20 @@
       "official": false,
       "summary": "The country's growth minister argues that its industrial carbon tax and emissions-reduction target have not prevented strong economic performance. Denmark aims for emissions 70% below 1990 levels by 2030.",
       "archivedAt": "2026-12-25T03:20:40.781Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "andhra-aerospace-facilities-20261226",
+      "section": "technology",
+      "title": "Andhra Pradesh advances private aerospace manufacturing and testing facilities",
+      "url": "https://www.thenewsminute.com/andhra-pradesh/andhra-cm-chandrababu-naidu-inaugurates-two-aerospace-facilities-in-tirupati-district",
+      "source": "The News Minute",
+      "published": "2026-12-26",
+      "official": false,
+      "summary": "The chief minister inaugurated facilities associated with EtherealX and Skyroot Aerospace in Tirupati district, supporting the state's plans to build a broader space manufacturing ecosystem.",
+      "region": "Andhra Pradesh",
+      "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
