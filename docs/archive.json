@@ -1,6 +1,20 @@
 {
-  "snapshotDate": "2026-12-30T02:50:51Z",
+  "snapshotDate": "2026-12-31T03:20:16Z",
   "items": [
+    {
+      "id": "alipurduar-zp-nit55-20261230",
+      "section": "tenders",
+      "title": "Alipurduar Zilla Parishad publishes prequalification tender",
+      "url": "https://alipurduar.gov.in/notice/office-of-the-alipurduar-zilla-parishad-published-notice-inviting-pre-qualification-cum-tender-3/",
+      "source": "Alipurduar District, Government of West Bengal",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "Notice WBZP/55-DE/APD/2026-27 is listed through January 6, 2027. Review the attached bid documents for scope and qualification.",
+      "region": "West Bengal",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
     {
       "id": "tenders-ananthapuramu-hospital-seeks-radiology-image-management-system-20261229",
       "section": "tenders",
@@ -12,8 +26,8 @@
       "summary": "Reputed firms and authorised distributors may submit sealed tenders for the PACS system by January 6, 2027 at 1 PM. Review the official specifications.",
       "region": "Andhra Pradesh",
       "archivedAt": "2026-12-30T02:49:17.906Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "angul-medical-recruitment-20261224",
@@ -67,6 +81,32 @@
       "archivedAt": "2026-12-25T03:20:40.781Z",
       "sourceStatus": "unverified",
       "checkedAt": "2026-12-27T03:23:36.000Z"
+    },
+    {
+      "id": "un-caretaker-20261230",
+      "section": "international",
+      "title": "UN prepares for 2027 under caretaker leadership",
+      "url": "https://apnews.com/article/beb1a6df4eab2ab4e82f7cd784f725e7",
+      "source": "Associated Press",
+      "published": "2026-12-30",
+      "official": false,
+      "summary": "AP reports the organisation enters the new year under a caretaker secretary-general after major powers failed to agree on a successor, with humanitarian work remaining a key responsibility.",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "brazil-environment-minister-20261230",
+      "section": "international",
+      "title": "Brazil appoints Jorge Viana to lead environment ministry",
+      "url": "https://apnews.com/article/d969b68c232f4aa12e1cf7b04c72eea1",
+      "source": "Associated Press",
+      "published": "2026-12-30",
+      "official": false,
+      "summary": "President Luiz Inácio Lula da Silva selected the former trade and investment promotion agency head to lead the environment portfolio, AP reports.",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
     },
     {
       "id": "asrb-qualification-addendum-20261223",
@@ -164,7 +204,7 @@
       "region": "West Bengal",
       "archivedAt": "2026-12-30T02:49:17.906Z",
       "sourceStatus": "unverified",
-      "checkedAt": null
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "careers-ladakh-staff-selection-board-opens-matriculation-level-20261229",
@@ -177,8 +217,8 @@
       "summary": "Advertisement LSSSSB/2026/03 invites eligible applicants for UT-cadre posts. Online submissions close January 28, 2027 at 6 PM; check the official appendix for posts and eligibility.",
       "region": "Ladakh",
       "archivedAt": "2026-12-30T02:49:17.906Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "chamoli-municipal-20261228",
@@ -234,6 +274,34 @@
       "archivedAt": "2026-12-24T02:51:09.794Z",
       "sourceStatus": "available",
       "checkedAt": "2026-12-27T03:23:36.000Z"
+    },
+    {
+      "id": "dsssb-advt07-20261230",
+      "section": "careers",
+      "title": "DSSSB publishes January recruitment schedule under advertisement 07/2026",
+      "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026_1.pdf#page=1",
+      "source": "Delhi Subordinate Services Selection Board",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "Applications for advertised Delhi government and autonomous-body posts open January 7, 2027 at noon and close February 5 at 11:59 PM. See the notification for post-wise eligibility.",
+      "region": "Delhi",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "durg-childcare-contract-20261230",
+      "section": "careers",
+      "title": "Durg invites contractual staff applications for government child care institutions",
+      "url": "https://durg.gov.in/en/notice/office-of-the-collector-department-of-women-and-child-development-panch-building-complex-district-durg-chhattisgarh-advertisement-advertisement-for-contractual-recruitment-in-government/",
+      "source": "District Durg, Government of Chhattisgarh",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The Mission Vatsalya recruitment notice is listed from December 30 to January 15, 2027. Consult both attached advertisements for posts, qualifications and submission requirements.",
+      "region": "Chhattisgarh",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
     },
     {
       "id": "bengaluru-tdr-exchange-20261227",
@@ -403,6 +471,20 @@
       "checkedAt": "2026-12-27T03:23:36.000Z"
     },
     {
+      "id": "gaurela-cooperative-godown-20261230",
+      "section": "tenders",
+      "title": "Chhattisgarh district seeks construction of cooperative storage and shops",
+      "url": "https://gaurela-pendra-marwahi.cg.gov.in/notice/online-tender-invitation-for-construction-work-of-godown-cum-shop-room-toilet-in-the-primary-service-cooperative-societies-under-district-cooperative-central-bank-ltd-in-gaurela-and-lalpura-of-develop/",
+      "source": "District Gaurela-Pendra-Marwahi, Government of Chhattisgarh",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The invitation concerns godowns, shop rooms and toilets at cooperative societies in Gaurela and Lalpura; the listing closes January 22, 2027.",
+      "region": "Chhattisgarh",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "gjust-financial-aid-20261226",
       "section": "funding",
       "title": "Guru Jambheshwar University posts student financial assistance notice",
@@ -429,6 +511,20 @@
       "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "available",
       "checkedAt": "2026-12-28T02:46:38.184Z"
+    },
+    {
+      "id": "iitgn-project-associate-20261230",
+      "section": "careers",
+      "title": "IIT Gandhinagar posts computer science project associate opening",
+      "url": "https://iitgn.ac.in/hi/careers/staff",
+      "source": "Indian Institute of Technology Gandhinagar",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The staff openings page lists a Project Associate-I position posted December 30 with applications due January 10, 2027. Refer to the linked detail and application pages.",
+      "region": "Gujarat",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
     },
     {
       "id": "amara-raja-awards-20261227",
@@ -539,8 +635,8 @@
       "summary": "A December 28 parliamentary response reports 662 sanctioned Nagar Van projects since 2020–21 across 28 states and three UTs. Funds are released in instalments; this is a programme update.",
       "region": "All India",
       "archivedAt": "2026-12-30T02:49:17.906Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "manjari-nirmatee-20261227",
@@ -705,8 +801,8 @@
       "summary": "The group reported FY2025–26 participation in farming, dairy and water conservation programmes. The figures describe company-reported results, not available grant funding.",
       "region": "All India",
       "archivedAt": "2026-12-30T02:49:17.906Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "technology-india-s-ai-research-output-and-commercial-20261229",
@@ -719,8 +815,8 @@
       "summary": "The report discusses India's strong artificial intelligence publication output alongside lower research impact and invention performance in selected technology fields.",
       "region": "All India",
       "archivedAt": "2026-12-30T02:49:17.906Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "karnataka-drought-aid-20261228",
@@ -789,8 +885,8 @@
       "summary": "The e-tender concerns site-specific soil and water conservation activities under the edible oilseeds mission. The notice lists January 6, 2027 as the end date.",
       "region": "West Bengal",
       "archivedAt": "2026-12-30T02:49:17.906Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "tenders-kendujhar-treasury-invites-manpower-service-providers-20261229",
@@ -803,8 +899,8 @@
       "summary": "The district seeks outsourced personnel services for the treasury and sub-treasuries. The tender listing closes January 6, 2027; review detailed staffing and bid conditions.",
       "region": "Odisha",
       "archivedAt": "2026-12-30T02:49:17.906Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "tender-kalyani-furniture-20261224",
@@ -819,6 +915,20 @@
       "archivedAt": "2026-12-27T03:27:01.157Z",
       "sourceStatus": "unverified",
       "checkedAt": "2026-12-28T02:46:38.184Z"
+    },
+    {
+      "id": "koraput-vehicle-tender-20261230",
+      "section": "tenders",
+      "title": "Koraput district seeks vehicle hire services",
+      "url": "https://koraput.odisha.gov.in/en/tender/tender-call-notice-hiring-vehicle-district-social-welfare-officer-koraput",
+      "source": "District Koraput, Government of Odisha",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The District Social Welfare Officer's notice lists January 8, 2027 at 4 PM as the closing time. See the attached tender for conditions.",
+      "region": "Odisha",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
     },
     {
       "id": "koriya-gp-skill-test-20261227",
@@ -915,8 +1025,8 @@
       "summary": "The district planning officer lists an ABF engagement notice through Visva-Bharati, open until January 5, 2027. Consult the linked advertisement for qualifications and application instructions.",
       "region": "West Bengal",
       "archivedAt": "2026-12-30T02:49:17.906Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "tenders-natungram-gram-panchayat-publishes-new-e-tender-20261229",
@@ -929,8 +1039,8 @@
       "summary": "Notice NGP-03/2026-2027 invites bids with a listed end date of January 5, 2027. Vendors should consult the attached specifications.",
       "region": "West Bengal",
       "archivedAt": "2026-12-30T02:49:17.906Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "careers-nagpur-invites-applications-for-district-protection-council-20261229",
@@ -943,8 +1053,8 @@
       "summary": "The official recruitment listing gives January 8, 2027 as the closing date for 2026–27 member appointments. Consult the linked notice for eligibility and appointment terms.",
       "region": "Maharashtra",
       "archivedAt": "2026-12-30T02:49:17.906Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "telangana-girls-stem-20261224",
@@ -1027,8 +1137,8 @@
       "summary": "The block development office in Odisha lists an electric vehicle hiring tender with submissions due January 30, 2027 at 4 PM. Refer to the bid documents.",
       "region": "Odisha",
       "archivedAt": "2026-12-30T02:49:17.906Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "kerala-devaswom-20261228",
@@ -1045,6 +1155,20 @@
       "checkedAt": "2026-12-30T02:49:23.258Z"
     },
     {
+      "id": "rgu-ldc-exam-20261228",
+      "section": "careers",
+      "title": "Rajiv Gandhi University schedules lower division clerk examination",
+      "url": "https://rgu.ac.in/uploads/notices/Notif%20RECR%20%28NT%29-28.12.%202026.pdf#page=1",
+      "source": "Rajiv Gandhi University",
+      "published": "2026-12-28",
+      "official": true,
+      "summary": "The university schedules the written exam for eligible existing applicants on January 13, 2027, with admit cards due January 7. This is not a fresh vacancy call.",
+      "region": "Arunachal Pradesh",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "careers-jhansi-agricultural-university-seeks-scientists-for-pulses-20261229",
       "section": "careers",
       "title": "Jhansi agricultural university seeks scientists for pulses research",
@@ -1055,8 +1179,8 @@
       "summary": "Advertisement 11/2026 seeks scientists under the ICAR chickpea and rabi pulses project. Online applications close February 3, 2027 at 5 PM; a hard copy is also required.",
       "region": "Uttar Pradesh",
       "archivedAt": "2026-12-30T02:49:17.906Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "gangasagar-vehicles-20261228",
@@ -1071,6 +1195,20 @@
       "archivedAt": "2026-12-29T03:16:40.202Z",
       "sourceStatus": "available",
       "checkedAt": "2026-12-30T02:49:23.258Z"
+    },
+    {
+      "id": "sambalpur-icds-printing-20261230",
+      "section": "tenders",
+      "title": "Sambalpur invites bids for Anganwadi learning materials",
+      "url": "https://sambalpur.odisha.gov.in/en/tender/tender-call-notice-printing-and-supply-materials-10-nos-icds-projects-sambalpur-district-be",
+      "source": "District Sambalpur, Government of Odisha",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "Notice 6099/SW covers printing and supply for ten ICDS projects and lists January 12, 2027 at 5 PM as the deadline.",
+      "region": "Odisha",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
     },
     {
       "id": "karnataka-farm-loan-recovery-20261225",
@@ -1254,6 +1392,20 @@
       "checkedAt": "2026-12-28T02:46:38.184Z"
     },
     {
+      "id": "kpcl-jsw-jv-20261230",
+      "section": "policy",
+      "title": "Karnataka power corporation signs joint venture with JSW Energy",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/karnataka-jsw-energy-sign-19200-cr-joint-venture-to-set-up-thermal-power-plant-in-chhattisgarh/articleshow/137176062.cms",
+      "source": "The Times of India",
+      "published": "2026-12-30",
+      "official": false,
+      "summary": "KPCL and JSW Energy signed an agreement for a proposed ₹19,200 crore, 1,600 MW thermal power project in Chhattisgarh.",
+      "region": "Karnataka",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "karnataka-frontier-tech-20261223",
       "section": "technology",
       "title": "Three Karnataka digital governance projects enter NITI frontier-tech repository",
@@ -1280,6 +1432,20 @@
       "archivedAt": "2026-12-26T03:14:42.092Z",
       "sourceStatus": "available",
       "checkedAt": "2026-12-29T03:13:11.366Z"
+    },
+    {
+      "id": "nit-r-cooling-20261229",
+      "section": "technology",
+      "title": "NIT Rourkela team develops electricity-free produce cooling chamber",
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/nit-r-team-develops-power-free-cooling-chamber-for-farm-produce/articleshow/137140310.cms",
+      "source": "The Times of India",
+      "published": "2026-12-29",
+      "official": false,
+      "summary": "Researchers reported a patented evaporative cooling system intended to reduce post-harvest spoilage. Further climate testing and industry collaboration are planned.",
+      "region": "Odisha",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
     },
     {
       "id": "odisha-startup-incubation-20261223",
@@ -1320,8 +1486,8 @@
       "summary": "Rajya Sabha data reported by the newspaper suggests women's participation in Haryana's MSME sector, particularly manufacturing, remains below the national benchmark.",
       "region": "Haryana",
       "archivedAt": "2026-12-30T02:49:17.906Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "technology-iit-madras-researchers-explore-future-wireless-connectivity-20261229",
@@ -1334,6 +1500,20 @@
       "summary": "A research group led by Prof. Radha Krishna Ganti is investigating AI-assisted networks, 6G and more precise location systems as prospective next steps beyond indigenous 5G.",
       "region": "Tamil Nadu",
       "archivedAt": "2026-12-30T02:49:17.906Z",
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
+    },
+    {
+      "id": "delhi-career-hubs-20261230",
+      "section": "education",
+      "title": "Delhi plans 15 career and overseas skills hubs",
+      "url": "https://timesofindia.indiatimes.com/city/delhi/delhi-to-set-up-15-career-and-overseas-skill-hubs-to-make-youth-job-ready/articleshow/137148933.cms",
+      "source": "The Times of India",
+      "published": "2026-12-30",
+      "official": false,
+      "summary": "The proposed centres will offer career guidance, employability training and overseas skills preparation in government institutions.",
+      "region": "Delhi",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -1348,8 +1528,8 @@
       "summary": "The state agriculture minister said procurement rates have increased nearly 79% over four years and discussed continued support for market access and agricultural education.",
       "region": "Goa",
       "archivedAt": "2026-12-30T02:49:17.906Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "haryana-education-budget-20261224",
@@ -1394,6 +1574,20 @@
       "checkedAt": "2026-12-30T02:49:23.258Z"
     },
     {
+      "id": "tripura-digital-schools-20261230",
+      "section": "education",
+      "title": "Tripura to pilot digital learning and AI training for teachers",
+      "url": "https://timesofindia.indiatimes.com/city/guwahati/tripura-to-pilot-digital-learning-ai-teacher-training-in-schools-to-better-education/articleshow/137149638.cms",
+      "source": "The Times of India",
+      "published": "2026-12-30",
+      "official": false,
+      "summary": "The chief minister said the state signed agreements with IIT Madras and Google for pilot programmes in PM SHRI and Vidyajyoti schools.",
+      "region": "Tripura",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "dharwad-agri-expo-20261222",
       "section": "agriculture",
       "title": "Dharwad agri-startup expo highlights practical farm innovations",
@@ -1432,8 +1626,8 @@
       "summary": "A ₹20 lakh lake-rejuvenation initiative was inaugurated, with local groundwater improvement and rural employment among its stated objectives.",
       "region": "Karnataka",
       "archivedAt": "2026-12-26T03:14:42.092Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "raichur-school-merger-20261224",
@@ -1446,8 +1640,8 @@
       "summary": "A proposed merger of 139 government schools under the KPS Magnet initiative has prompted concerns from local stakeholders. The reported proposal is not a final merger decision.",
       "region": "Karnataka",
       "archivedAt": "2026-12-26T03:14:42.092Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "agriculture-dharwad-campaign-encourages-indigenous-seeds-and-traditional-20261229",
@@ -1460,8 +1654,8 @@
       "summary": "Sahaja Samrudha's campaign highlighted traditional food and seed diversity. Agriculture officials encouraged FPOs and women’s self-help groups to explore existing schemes and credit support.",
       "region": "Karnataka",
       "archivedAt": "2026-12-30T02:49:17.906Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "belagavi-science-meet-20261227",
@@ -1474,8 +1668,8 @@
       "summary": "The Karnataka State Scientific Research Council and partners have planned a two-day science event from December 28, with student participation and an exhibition.",
       "region": "Karnataka",
       "archivedAt": "2026-12-28T02:46:25.433Z",
-      "sourceStatus": "unverified",
-      "checkedAt": null
+      "sourceStatus": "available",
+      "checkedAt": "2026-12-31T03:17:22.375Z"
     },
     {
       "id": "telangana-rural-infra-20261225",
@@ -2048,6 +2242,20 @@
       "checkedAt": null
     },
     {
+      "id": "msme-growth-monitoring-20261229",
+      "section": "msme",
+      "title": "MSME ministry plans to track enterprise growth from January",
+      "url": "https://www.business-standard.com/industry/sme/govt-to-track-msme-growth-from-jan-1-focus-on-jobs-and-exports-secy-126122901185_1.html",
+      "source": "Business Standard",
+      "published": "2026-12-29",
+      "official": false,
+      "summary": "The MSME secretary said the ministry will monitor movement from micro to larger enterprise categories and assess jobs, exports and other economic contributions.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "intl-cleanenergy-review-20261226",
       "section": "international",
       "title": "Year-end review tracks growth in clean technologies amid climate setbacks",
@@ -2173,6 +2381,20 @@
       "checkedAt": null
     },
     {
+      "id": "andhra-rythu-bazaar-20261230",
+      "section": "agriculture",
+      "title": "Andhra Pradesh plans direct procurement amid vegetable price falls",
+      "url": "https://www.financialexpress.com/india-news/no-loss-no-profit-model-rythu-bazaars-how-andhra-plans-to-shield-tomato-onion-farmers/4422339/",
+      "source": "Financial Express",
+      "published": "2026-12-30",
+      "official": false,
+      "summary": "The state announced purchases of tomato and onion produce from low-price markets, with sales through Rythu Bazaars on a cost-recovery basis.",
+      "region": "Andhra Pradesh",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "edtech-ai-universities-20261228",
       "section": "education",
       "title": "University AI training creates new opportunities for education technology firms",
@@ -2270,6 +2492,20 @@
       "checkedAt": null
     },
     {
+      "id": "iisc-gpu-workstation-20261230",
+      "section": "tenders",
+      "title": "IISc seeks GPU workstation for research project",
+      "url": "https://www.iisc.ac.in/wp-content/uploads/2026/12/IISc-tenders-format-Workstation.pdf#page=1",
+      "source": "Indian Institute of Science",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "Tender ICED-DRIP/2026/06/RFQ-01-RFL invites eligible bidders and OEMs, with submissions due January 19, 2027 at 3:30 PM IST.",
+      "region": "Karnataka",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "iitdh-project-associate-20261224",
       "section": "careers",
       "title": "IIT Dharwad lists project associate recruitment with January 5 deadline",
@@ -2312,6 +2548,20 @@
       "checkedAt": "2026-12-25T03:20:53.794Z"
     },
     {
+      "id": "jnpa-contract-staff-20261229",
+      "section": "careers",
+      "title": "JNPA advertises contract HR and administrative roles",
+      "url": "https://www.jnport.gov.in/page/careers/blFJVkdZUThLQzc4ZWdXWk4xMkZ0UT09",
+      "source": "Jawaharlal Nehru Port Authority",
+      "published": "2026-12-29",
+      "official": true,
+      "summary": "The official careers listing records HR executive, executive assistant and Hindi typist roles advertised December 29, with an end date of January 28, 2027. Check the advertisement before applying.",
+      "region": "Maharashtra",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "nitk-group-a-20261224",
       "section": "careers",
       "title": "NITK Surathkal recruits for 10 regular Group A non-teaching posts",
@@ -2322,6 +2572,19 @@
       "summary": "The December 24 advertisement invites eligible candidates to apply for ten vacancies, including backlog posts, by January 23, 2027 at 11:59 PM.",
       "region": "Karnataka",
       "archivedAt": "2026-12-26T03:14:42.092Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "climate-progress-review-20261230",
+      "section": "international",
+      "title": "Climate year-end review balances setbacks with reasons for optimism",
+      "url": "https://www.latimes.com/environment/story/2026-12-30/good-climate-news-that-happened-in-2026",
+      "source": "Los Angeles Times",
+      "published": "2026-12-30",
+      "official": false,
+      "summary": "The review notes the lack of a formal headline agreement at this year's UN climate summit alongside progress in some areas of climate action.",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -2437,6 +2700,20 @@
       "checkedAt": null
     },
     {
+      "id": "nitw-laser-20261230",
+      "section": "tenders",
+      "title": "NIT Warangal publishes quotation notice for research lasers",
+      "url": "https://www.nitw.ac.in/content/23/be894f8b-787e-4493-8c7d-8ebf5f1a175e/",
+      "source": "National Institute of Technology Warangal",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The notice covers supply, installation and commissioning of laser equipment and accessories and is listed through January 18, 2027. Check the attached specifications.",
+      "region": "Telangana",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "pib-note-161181",
       "section": "tenders",
       "title": "Pradhan Mantri Gram Sadak Yojana reports rural connectivity progress",
@@ -2503,6 +2780,34 @@
       "summary": "The first co-originated asset-backed securities transaction on RXIL implements a budget announcement intended to improve institutional funding for MSME invoice financing.",
       "region": "All India",
       "archivedAt": "2026-12-30T02:49:17.906Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2356866",
+      "section": "msme",
+      "title": "Khadi sales reach ₹7,868.74 crore in FY2025–26",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356866&lang=2&reg=48",
+      "source": "Press Information Bureau · Ministry of Micro, Small & Medium Enterprises",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The ministry reports more than sixfold growth since FY2014–15 and describes exhibitions and promotional campaigns supporting rural industry.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2356968",
+      "section": "agriculture",
+      "title": "BIS introduces new traceability standard for dairy processors",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356968&lang=2&reg=48",
+      "source": "Press Information Bureau · Ministry of Consumer Affairs, Food & Public Distribution",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "IS 20328:2026 sets out traceability requirements for milk and dairy products through collection, processing, packaging, storage and retail.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -3503,6 +3808,146 @@
       "checkedAt": null
     },
     {
+      "id": "pib-2356852",
+      "section": "policy",
+      "title": "Railway bill proposes updated infrastructure and land-development rules",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356852&lang=2&reg=48",
+      "source": "Press Information Bureau",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "A PIB backgrounder explains proposed legal changes, including special railway categories and agreements on sharing additional proceeds from land development.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2356881",
+      "section": "policy",
+      "title": "NMC seeks feedback on proposal to raise medical faculty age limit",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356881&lang=1&reg=22",
+      "source": "Press Information Bureau · Ministry of Health and Family Welfare",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The draft regulations published on 28 December propose increasing the upper limit from 70 to 75 years. Stakeholders can comment before finalisation.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2356904",
+      "section": "msme",
+      "title": "Textile PLI application deadline extended to 28 February 2027",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356904&lang=2&reg=48",
+      "source": "Press Information Bureau · Ministry of Textiles",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The extension covers fresh applications and migration from earlier rounds into Round 4, supporting man-made fibre apparel, fabrics and technical textiles. Check scheme eligibility.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2356941",
+      "section": "funding",
+      "title": "PM VIKAS reports ₹179.68 crore utilised across 64 projects",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356941&lang=1&reg=3",
+      "source": "Press Information Bureau · Ministry of Minority Affairs",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The ministry reports 94,724 enrolments and explains that scheme funds are released to implementing agencies. The update is not a fresh invitation for proposals.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357079",
+      "section": "technology",
+      "title": "Indigenous hydrogen train completes trials on Sonipat–Delhi section",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357079&lang=2&reg=48",
+      "source": "Press Information Bureau · Ministry of Railways",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The railway minister said testing was completed; extension to Delhi from Jind is subject to railway safety inspection.",
+      "region": "Haryana",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357098",
+      "section": "education",
+      "title": "Skill India Digital Hub reports diverse courses and job linkages",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357098&lang=1&reg=3",
+      "source": "Press Information Bureau · Ministry of Skill Development and Entrepreneurship",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "A parliamentary reply lists over 1,000 PMKVY course codes and links to apprenticeship and employment portals; the platform supports 23 Indian languages.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357159",
+      "section": "agriculture",
+      "title": "Cooperative grain storage plan identifies 1,290 societies",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357159&lang=2&reg=48",
+      "source": "Press Information Bureau · Ministry of Cooperation",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The ministry reports identified capacity of 20.51 lakh tonnes and hiring assurances from public procurement and storage bodies for 779 cooperative godowns.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357173",
+      "section": "agriculture",
+      "title": "Bodoland reports 115 operational new multipurpose PACS",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357173&lang=2&reg=48",
+      "source": "Press Information Bureau · Ministry of Cooperation",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "A parliamentary reply also reports 79 PACS in the Bodoland Territorial Region on the national cooperative accounting platform.",
+      "region": "Assam",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357236",
+      "section": "technology",
+      "title": "NHAI launches free-flow toll system at Badarpur",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357236&lang=2&reg=48",
+      "source": "Press Information Bureau · Ministry of Road Transport & Highways",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The agency reports its tenth multi-lane free-flow tolling installation, on the Delhi–Agra highway near the Delhi–Haryana border.",
+      "region": "Delhi",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357356",
+      "section": "policy",
+      "title": "Panchayat ministry reviews new rural governance programme",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357356&lang=2&reg=48",
+      "source": "Press Information Bureau · Ministry of Panchayati Raj",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The year-end review describes the ₹7,395.55 crore PM Viksit Gram Swaraj Yojana approved in October and reports annual action plan discussions with 22 states.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "pib-2355187",
       "section": "policy",
       "title": "Centre and states to discuss governance priorities at Chief Secretaries conference",
@@ -4329,6 +4774,244 @@
       "checkedAt": null
     },
     {
+      "id": "pib-2356953",
+      "section": "agriculture",
+      "title": "IMD details nationwide crop-specific weather advisory network",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356953&lang=1&reg=3",
+      "source": "Press Information Bureau · Ministry of Earth Sciences",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The government describes weather guidance through Gramin Krishi Mausam Sewa, implemented with 55 host institutions across agricultural districts.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2356990",
+      "section": "funding",
+      "title": "Unified portal supports tracking of government research grants",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356990&lang=1&reg=3",
+      "source": "Press Information Bureau · Ministry of Science & Technology",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "A parliamentary reply describes digital processing of grants and the Unified Project Management System for coordinating publicly funded R&D projects.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2356991",
+      "section": "funding",
+      "title": "Government addresses innovation grant disbursement delays",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356991&lang=1&reg=3",
+      "source": "Press Information Bureau · Ministry of Science & Technology",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The ministry acknowledges representations about delays in BIRAC grant payments and outlines existing research and deep-tech funding initiatives.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2356999",
+      "section": "funding",
+      "title": "Research infrastructure support extends to underserved innovation regions",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356999&lang=1&reg=3",
+      "source": "Press Information Bureau · Ministry of Science & Technology",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The ministry outlines competitive FIST and PURSE support for research institutions and NIDHI inclusive incubator support in regions with limited startup ecosystems.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357023",
+      "section": "technology",
+      "title": "Space department outlines private-sector collaboration and technology access",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357023&lang=1&reg=3",
+      "source": "Press Information Bureau · Department of Space",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "A parliamentary reply describes access to satellite and geospatial data and support for industry participation under the Indian Space Policy 2023.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357032",
+      "section": "technology",
+      "title": "CSIR reports progress on precision agriculture technologies",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357032&lang=1&reg=3",
+      "source": "Press Information Bureau · Ministry of Science & Technology",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "A parliamentary reply describes projects in crop monitoring, sensors and post-harvest management, at stages from pilot testing to industrial technology transfer.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357068",
+      "section": "technology",
+      "title": "C-DAC and disability institute partner on accessible technologies",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357068&lang=2&reg=48",
+      "source": "Press Information Bureau · Ministry of Social Justice & Empowerment",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The five-year agreement covers sign-language translation, assistive tools, accessible learning resources and training.",
+      "region": "Maharashtra",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357088",
+      "section": "funding",
+      "title": "National AI skills initiative reports 87,000-plus registrations for scholarship programme",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357088&lang=1&reg=3",
+      "source": "Press Information Bureau · Ministry of Information & Broadcasting",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "IICT's industry-backed initiative announced 15,000 scholarships and includes online modules and workshops. Registrations reported are not scholarship awards.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357094",
+      "section": "msme",
+      "title": "Postal network expands support for small exporters and e-commerce",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357094&lang=2&reg=48",
+      "source": "Press Information Bureau · Ministry of Communications",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "A parliamentary reply describes parcel network upgrades and Dak Niryat Kendras that facilitate exports by artisans, SHGs and MSMEs.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357101",
+      "section": "funding",
+      "title": "Jan Shikshan Sansthans receive ₹442.16 crore in grants over three years",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357101&lang=1&reg=3",
+      "source": "Press Information Bureau · Ministry of Skill Development and Entrepreneurship",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The government reports 294 functioning centres across 26 states and seven UTs, including 12 in Karnataka, and 15.22 lakh trainees during FY2023–24 to FY2025–26.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357105",
+      "section": "education",
+      "title": "Government reports AI skilling progress through SOAR and ITIs",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357105&lang=1&reg=3",
+      "source": "Press Information Bureau · Ministry of Skill Development and Entrepreneurship",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "A parliamentary reply reports 163,482 SOAR learner certifications as of 17 December and describes 31 new-age vocational courses.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357111",
+      "section": "msme",
+      "title": "Automotive skill-gap study highlights EV and service sector needs",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357111&lang=1&reg=1",
+      "source": "Press Information Bureau · Ministry of Skill Development and Entrepreneurship",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The ministry reports that ITIs may seek affiliation for the Mechanic Electric Vehicle trade, including in Punjab, and industry can pursue fast-track new-age ITI affiliation.",
+      "region": "Punjab",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357167",
+      "section": "agriculture",
+      "title": "Cooperation ministry outlines village-level cooperative diversification",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357167&lang=2&reg=48",
+      "source": "Press Information Bureau · Ministry of Cooperation",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "A parliamentary reply describes model PACS bylaws, digital accounting, grain storage and FPO formation as routes to broader rural services and business activities.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357192",
+      "section": "agriculture",
+      "title": "Madhya Pradesh reports formation of 2,541 new cooperatives",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357192&lang=1&reg=3",
+      "source": "Press Information Bureau · Ministry of Cooperation",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "Official database figures as of 12 December cover new multipurpose agricultural credit, dairy and fisheries cooperatives established since February 2023.",
+      "region": "Madhya Pradesh",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357224",
+      "section": "education",
+      "title": "Education ministry reports over 23 crore APAAR IDs created",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357224&lang=2&reg=48",
+      "source": "Press Information Bureau · Ministry of Education",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The ministry reported more than 23 crore academic identifiers mapped to states and UTs and asked schools to inform parents that enrolment is voluntary.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357229",
+      "section": "education",
+      "title": "Education ministry directs action on expired accreditation disclosures",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357229&lang=2&reg=48",
+      "source": "Press Information Bureau · Ministry of Education",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "NAAC and UGC have been directed to implement audit recommendations on identifying institutions with lapsed accreditation. Students should check accreditation directly.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "pib-2357275",
+      "section": "policy",
+      "title": "Law Commission recommends a national sentencing framework",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357275&lang=1&reg=1",
+      "source": "Press Information Bureau · Ministry of Law and Justice",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "Report 290 recommends structured sentencing guidance and a statutory council to support research and institutional coordination. These are recommendations, not enacted law.",
+      "region": "All India",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "malabar-csr-kerala-20261222",
       "section": "funding",
       "title": "Malabar Group outlines ₹200 crore five-year CSR plan for Kerala",
@@ -4406,6 +5089,19 @@
       "official": false,
       "summary": "The government announced emergency measures to support evacuation and rescue operations after severe rainfall and storms displaced communities.",
       "archivedAt": "2026-12-25T03:20:40.781Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "global-trade-imbalances-20261230",
+      "section": "international",
+      "title": "Analysis examines widening global trade imbalances in the AI investment cycle",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/super-sized-global-trade-imbalances-are-ticking-time-bomb-2026-12-30/",
+      "source": "Reuters",
+      "published": "2026-12-30",
+      "official": false,
+      "summary": "A Reuters commentary links large US capital goods imports and strong Asian technology exports to concerns about the balance of global trade. This is analysis, not a forecast certainty.",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -4579,6 +5275,19 @@
       "checkedAt": null
     },
     {
+      "id": "global-markets-review-20261230",
+      "section": "international",
+      "title": "Global markets review highlights energy volatility and AI investment",
+      "url": "https://www.reuters.com/world/china/global-markets-2026-pix-2026-12-30/",
+      "source": "Reuters",
+      "published": "2026-12-30",
+      "official": false,
+      "summary": "Reuters examines how geopolitical uncertainty, changing energy prices, AI-related equity investment and bond-market stress shaped international markets in 2026.",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
       "id": "intl-myanmar-china-20261226",
       "section": "international",
       "title": "Myanmar leader plans China visit ahead of peace conference",
@@ -4601,6 +5310,19 @@
       "official": false,
       "summary": "The agreement prolongs tariff limits and supports continued trade in critical minerals, even as disagreements over advanced semiconductor export controls persist.",
       "archivedAt": "2026-12-25T03:15:30.444Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "china-pmi-dec-20261231",
+      "section": "international",
+      "title": "China's manufacturing activity contracts for third consecutive month",
+      "url": "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/",
+      "source": "Reuters",
+      "published": "2026-12-31",
+      "official": false,
+      "summary": "Reuters reports that the official December factory survey showed a third consecutive month of contraction, amid weak consumer demand.",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
@@ -4827,6 +5549,19 @@
       "official": true,
       "summary": "The Secretary-General highlighted the needs of civilians affected by conflicts in Ukraine, Sudan and Yemen, urging an end to hostilities and action to protect people facing shortages of essential supplies.",
       "archivedAt": "2026-12-25T03:15:30.444Z",
+      "sourceStatus": "unverified",
+      "checkedAt": null
+    },
+    {
+      "id": "un-taiz-humanitarian-assistance-20261230",
+      "section": "international",
+      "title": "UN reports cash and voucher assistance in Yemen's Ta’iz governorate",
+      "url": "https://www.un.org/sg/fr/node/401528",
+      "source": "United Nations",
+      "published": "2026-12-30",
+      "official": true,
+      "summary": "The December 30 briefing said more than 30 humanitarian organisations provided assistance to about 350,000 people from August to mid-December and called for safe aid access.",
+      "archivedAt": "2026-12-31T03:18:11.950Z",
       "sourceStatus": "unverified",
       "checkedAt": null
     },
